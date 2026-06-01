@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align: center;
+
+        }
+
+        input[type="text"] {
+            border-radius: 5px;
+            width: 200px;
+            height: 20px;
+            margin: 5px;
+            padding: 5px;
+        }
+
+        #mbn,
+        #email {
+            width: 425px
+        }
+
+        .terms {
+            margin-left: 40px;
+            color: gray;
+            font-size: 14px;
+        }
+
+        .register-tag {
+            background-color: #4a90e2;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 12px;
+        }
+
+        .buttons {
+            width: 460px;
+            margin: 20px auto;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .register-btn,
+        .signin-btn {
+            width: 220px;
+            height: 50px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 24px;
+        }
+
+        .register-btn {
+            background-color: #428bca;
+        }
+
+        .signin-btn {
+            background-color: #5cb85c;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Sign up</h1>
+    <div><input type="text" id="fname" placeholder="First name"><input type="text" id="lname" placeholder="Last name">
+    </div>
+    <div><input type="text" id="mbn" placeholder="Mobile No."></div>
+    <div><input type="text" id="email" placeholder="Email Address"></div>
+    <div><input type="text" id="pass" placeholder="Password"><input type="text" id="conpass" placeholder="Confirm Password"></div>
+    <div> <input type="checkbox" id="cb"><label for="cb">I Agree</label>
+        <span class="terms">
+            By clicking <span class="register-tag">Register</span>, you agree to the
+            <a href="#">Terms and Conditions</a> set <br> out by this site, including our
+            Cookie Use.
+        </span>
+    </div>
+    <div class="buttons">
+        <button class="register-btn">Register</button>
+        <button class="signin-btn">Sign In</button>
+    </div>
+
+</body>
+
+
+
+</html>
